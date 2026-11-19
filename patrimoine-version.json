@@ -1,6 +1,6 @@
 {
-  "versionCode": 2064,
-  "versionName": "0.2.64",
+  "versionCode": 2065,
+  "versionName": "0.2.65",
   "url": "https://github.com/mailpersoys-droid/patrimoine-apk/releases/latest/download/patrimoine.apk",
-  "notes": "Signature rangée hors du dépôt, même clé"
+  "notes": "Gérer vos contrats dans Réglages : ajouter, renommer, couleur, ordre, retirer"
 }
