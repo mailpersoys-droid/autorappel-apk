@@ -1,6 +1,6 @@
 {
-  "versionCode": 2065,
-  "versionName": "0.2.65",
+  "versionCode": 2066,
+  "versionName": "0.2.66",
   "url": "https://github.com/mailpersoys-droid/patrimoine-apk/releases/latest/download/patrimoine.apk",
-  "notes": "Gérer vos contrats dans Réglages : ajouter, renommer, couleur, ordre, retirer"
+  "notes": "Relevé du matin sans déverrouiller : par le site, une seule notification"
 }
