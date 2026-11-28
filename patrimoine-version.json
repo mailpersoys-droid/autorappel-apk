@@ -1,6 +1,6 @@
 {
-  "versionCode": 2066,
-  "versionName": "0.2.66",
+  "versionCode": 2067,
+  "versionName": "0.2.67",
   "url": "https://github.com/mailpersoys-droid/patrimoine-apk/releases/latest/download/patrimoine.apk",
-  "notes": "Relevé du matin sans déverrouiller : par le site, une seule notification"
+  "notes": "Relevé du matin : meilleure lecture du code SMS et diagnostic"
 }
