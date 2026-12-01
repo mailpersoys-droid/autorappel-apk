@@ -1,6 +1,6 @@
 {
-  "versionCode": 2067,
-  "versionName": "0.2.67",
+  "versionCode": 2068,
+  "versionName": "0.2.68",
   "url": "https://github.com/mailpersoys-droid/patrimoine-apk/releases/latest/download/patrimoine.apk",
-  "notes": "Relevé du matin : meilleure lecture du code SMS et diagnostic"
+  "notes": "Relevé du matin : lecture du code SMS téléphone verrouillé"
 }
