@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>AutoRappel: นโยบายความเป็นส่วนตัว</title>
+<style>
+  :root{
+    --bg:#ffffff; --fg:#1b1d21; --muted:#5a6068; --line:#dde1e6; --card:#f5f7fa; --accent:#1a5fb4;
+  }
+  @media (prefers-color-scheme: dark){
+    :root{ --bg:#14161a; --fg:#e8eaed; --muted:#a3a9b1; --line:#2c3037; --card:#1c1f25; --accent:#8ab4f8; }
+  }
+  *{box-sizing:border-box}
+  html{-webkit-text-size-adjust:100%}
+  body{margin:0;background:var(--bg);color:var(--fg);font:17px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,"Noto Sans","Noto Sans Hebrew","Noto Sans Arabic","Noto Sans JP","Noto Sans Devanagari",Helvetica,Arial,sans-serif}
+  main{max-width:44rem;margin:0 auto;padding:20px 16px 56px}
+  h1{font-size:1.7rem;line-height:1.25;margin:.2em 0 .3em}
+  h2{font-size:1.2rem;line-height:1.3;margin:1.9em 0 .5em;padding-top:.4em;border-top:1px solid var(--line)}
+  p,ul,dl{margin:.6em 0}
+  ul{padding-inline-start:1.3em;padding-inline-end:0}
+  li{margin:.3em 0}
+  dt{font-weight:650;margin-top:.8em}
+  dd{margin:.1em 0 0 0;color:var(--fg)}
+  a{color:var(--accent)}
+  .langs{font-size:.95rem;line-height:1.9;margin:0 0 1.2em;padding:8px 12px;background:var(--card);border:1px solid var(--line);border-radius:12px}
+  .langs a,.langs strong{display:inline-block;margin-inline-end:.6em;white-space:nowrap}
+  .meta{color:var(--muted);font-size:.95rem}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px 16px;margin:1em 0}
+  .card p:first-child{margin-top:0}.card p:last-child{margin-bottom:0}
+  code{font:.92em ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;word-break:break-word;direction:ltr;unicode-bidi:isolate}
+  a[href^="mailto:"]{direction:ltr;unicode-bidi:isolate;display:inline-block}
+</style>
+</head>
+<body>
+<main>
+<nav class="langs" aria-label="ภาษา">
+<a href="confidentialite.html" lang="fr" hreflang="fr">Français</a>
+<a href="confidentialite-en.html" lang="en" hreflang="en">English</a>
+<a href="confidentialite-he.html" lang="he" hreflang="he">עברית</a>
+<a href="confidentialite-ar.html" lang="ar" hreflang="ar">العربية</a>
+<a href="confidentialite-es.html" lang="es" hreflang="es">Español</a>
+<a href="confidentialite-pt-BR.html" lang="pt-BR" hreflang="pt-BR">Português (Brasil)</a>
+<a href="confidentialite-de.html" lang="de" hreflang="de">Deutsch</a>
+<a href="confidentialite-it.html" lang="it" hreflang="it">Italiano</a>
+<a href="confidentialite-ru.html" lang="ru" hreflang="ru">Русский</a>
+<a href="confidentialite-tr.html" lang="tr" hreflang="tr">Türkçe</a>
+<a href="confidentialite-ja.html" lang="ja" hreflang="ja">日本語</a>
+<a href="confidentialite-hi.html" lang="hi" hreflang="hi">हिन्दी</a>
+<a href="confidentialite-nl.html" lang="nl" hreflang="nl">Nederlands</a>
+<a href="confidentialite-pl.html" lang="pl" hreflang="pl">Polski</a>
+<a href="confidentialite-uk.html" lang="uk" hreflang="uk">Українська</a>
+<a href="confidentialite-zh-CN.html" lang="zh-CN" hreflang="zh-CN">简体中文</a>
+<a href="confidentialite-zh-TW.html" lang="zh-TW" hreflang="zh-TW">繁體中文</a>
+<a href="confidentialite-ko.html" lang="ko" hreflang="ko">한국어</a>
+<a href="confidentialite-id.html" lang="id" hreflang="id">Bahasa Indonesia</a>
+<a href="confidentialite-vi.html" lang="vi" hreflang="vi">Tiếng Việt</a>
+<strong lang="th">ไทย</strong>
+<a href="confidentialite-fa.html" lang="fa" hreflang="fa">فارسی</a>
+<a href="confidentialite-ur.html" lang="ur" hreflang="ur">اردو</a>
+<a href="confidentialite-bn.html" lang="bn" hreflang="bn">বাংলা</a>
+<a href="confidentialite-ms.html" lang="ms" hreflang="ms">Bahasa Melayu</a>
+<a href="confidentialite-fil.html" lang="fil" hreflang="fil">Filipino</a>
+</nav>
+<h1>AutoRappel: นโยบายความเป็นส่วนตัว</h1>
+<p class="meta">อัปเดตล่าสุด: 1 มกราคม 2027 (เวอร์ชัน 1.2) · แอป AutoRappel เวอร์ชัน Google Play (แพ็กเกจ <code>com.yoni.autorappel</code>)</p>
+<div class="card">
+<p><strong>โดยสรุป</strong> ไม่มีบัญชี ไม่มีโฆษณา ไม่มีการติดตาม เราไม่ขายข้อมูลเด็ดขาด การเตือน ข้อความ และปฏิทินของคุณอยู่ในโทรศัพท์ของคุณ</p>
+<p>มีเพียงสองสิ่งที่ใช้อินเทอร์เน็ต: <strong>การซื้อ Premium</strong> (ผ่าน Google Play) และ <strong>หากคุณเปิดใช้</strong> (ทำได้เฉพาะภาษาฝรั่งเศสหรืออังกฤษ) <strong>การดาวน์โหลดโมเดลของผู้ช่วย AI หนึ่งครั้ง</strong> (จาก Hugging Face) รายละเอียดอยู่ด้านล่าง</p>
+</div>
+<h2>1. ใครเป็นผู้รับผิดชอบ</h2>
+<p>แอปนี้เผยแพร่โดย Babelo ("เรา") หากมีคำถามเกี่ยวกับนโยบายนี้: <a href="mailto:skillit.ny@gmail.com">skillit.ny@gmail.com</a></p>
+<p>เราไม่มีเซิร์ฟเวอร์ที่รับข้อมูลของคุณ และเราไม่เคยเห็นข้อมูลนั้น: แอปทำงานในโทรศัพท์ของคุณ</p>
+<h2>2. สิ่งที่แอปเก็บไว้ในโทรศัพท์ของคุณ</h2>
+<p>ข้อมูลต่อไปนี้ถูกบันทึกในพื้นที่เก็บข้อมูลส่วนตัวของแอปในโทรศัพท์ และไม่ออกไปเอง:</p>
+<ul>
+<li>การเตือน นัดหมาย และข้อความตั้งเวลาของคุณ (เนื้อหา เวลา วัน)</li>
+<li>ผู้รับข้อความ เมื่อคุณเลือก: แอป <strong>ไม่มี</strong> สิทธิ์เข้าถึงสมุดรายชื่อทั้งหมด เห็นเฉพาะรายชื่อ (ชื่อและหมายเลข) ที่คุณแตะในตัวเลือกรายชื่อของ Android</li>
+<li>การตั้งค่าของคุณ (รวมถึงภาษาของแอป) และสถานะการซื้อ Premium</li>
+<li>ปฏิทินของคุณ <strong>เฉพาะเมื่อคุณอนุญาต</strong>: แอปอ่านปฏิทิน (อ่านอย่างเดียว ไม่เปลี่ยนแปลงอะไร) เพื่อแจ้งคุณก่อนถึงนัดหมาย และไม่คัดลอกปฏิทินออกจากโทรศัพท์</li>
+<li><strong>รายงานข้อขัดข้อง</strong> เมื่อแอปหยุดทำงาน (ไม่เกิน 5 รายการ): วันที่ เวอร์ชันแอป เวอร์ชัน Android รุ่นโทรศัพท์ และบรรทัดโค้ดโปรแกรม รายงาน <strong>ไม่มี</strong> ข้อความ ชื่อ หรือหมายเลขใด ๆ รายงานอยู่ในโทรศัพท์ และจะออกไปก็ต่อเมื่อคุณแตะ "ส่งรายงาน" และเลือกแอปที่ใช้ส่งด้วยตัวเอง (คุณเห็นเนื้อหาก่อน)</li>
+<li><strong>ค่าที่วัดจากผู้ช่วย AI</strong> (เฉพาะระยะเวลาและตัวเลข ไม่มีเนื้อหาข้อความ)</li>
+<li>ไฟล์โมเดลของผู้ช่วย AI หากคุณดาวน์โหลดไว้</li>
+<li><strong>ข้อมูลสำรอง</strong> ที่คุณสร้างเองในการตั้งค่า: ไฟล์จะถูกเขียนลงใน <code>Downloads/AutoRappel</code> และ Android จะเปิดหน้าต่างแชร์ ไฟล์นี้มีการเตือนและข้อความของคุณ (จึงมีชื่อและหมายเลขของผู้รับด้วย) และจะออกไปก็ต่อเมื่อคุณเลือกแอปในหน้าต่างแชร์</li>
+</ul>
+<p>แอปยังตรวจดูว่ามีการติดตั้ง WhatsApp, WhatsApp Business และ Telegram หรือไม่ เพื่อแสดงปุ่มที่ถูกต้อง ข้อมูลนี้อยู่ในโทรศัพท์ของคุณ</p>
+<p>การสำรองข้อมูลอัตโนมัติของ Android (คลาวด์และการย้ายระหว่างโทรศัพท์) ถูกปิดสำหรับแอปนี้: Android ไม่คัดลอกข้อมูลของแอปไปที่อื่น</p>
+<h2>3. สิ่งที่ออกจากโทรศัพท์</h2>
+<dl>
+<dt>ก) การซื้อ Premium: Google Play</dt>
+<dd>Premium เป็นการซื้อครั้งเดียวผ่านหน้าชำระเงินของ Google Play โดย Google เป็นผู้ดำเนินการชำระเงิน แอปไม่เคยเห็นข้อมูลบัตรหรือการชำระเงินของคุณ และได้รับเพียงการยืนยันว่าซื้อสำเร็จ แอปใช้ Google Play Billing Library ซึ่งสื่อสารกับแอป Google Play ในโทรศัพท์ของคุณ ตามข้อมูลของ Google ไลบรารีนี้ยังบันทึกข้อมูลทางเทคนิคเกี่ยวกับการใช้งานของตัวเอง (การเรียกที่สำเร็จหรือล้มเหลว ปัญหาการเชื่อมต่อ) เพื่อปรับปรุงตัวเอง (บันทึกประจำรุ่นของ Google Play Billing Library 6) โดยเราไม่ได้รับบันทึกเหล่านี้ Google จัดการข้อมูลนี้ตามนโยบายของตนเอง: <a href="https://policies.google.com/privacy">policies.google.com/privacy</a></dd>
+
+<dt>ข) ผู้ช่วย AI: ดาวน์โหลดหนึ่งครั้งจาก Hugging Face (หากคุณเปิดใช้)</dt>
+<dd>หากคุณแตะ "เปิดผู้ช่วย AI" โทรศัพท์จะดาวน์โหลดไฟล์ขนาดประมาณ 2.6 GB ผ่าน Wi-Fi เท่านั้น จากที่เก็บสาธารณะ <code>litert-community</code> ของ Hugging Face (huggingface.co และเครือข่ายกระจายข้อมูล) เช่นเดียวกับการดาวน์โหลดทางอินเทอร์เน็ตทุกครั้ง Hugging Face จะเห็นที่อยู่ IP ของโทรศัพท์และคำขอไฟล์ แอปไม่ส่งอะไรเพิ่มเติม: ไม่มีบัญชี ไม่มีตัวระบุ ไม่มีเนื้อหา จากนั้นแอปจะตรวจสอบลายนิ้วมือของไฟล์ Hugging Face จัดการที่อยู่ IP ตามนโยบายของตนเอง: <a href="https://huggingface.co/privacy">huggingface.co/privacy</a> เมื่อมีไฟล์แล้ว ผู้ช่วยทำงาน <strong>ในโทรศัพท์ของคุณโดยไม่ใช้อินเทอร์เน็ต</strong>: ข้อความของคุณไม่ถูกส่งออกไปเด็ดขาด คุณลบผู้ช่วยได้ทุกเมื่อ ("ลบผู้ช่วย AI") หากคุณไม่เปิดใช้ จะไม่มีการดาวน์โหลดใด ๆ</dd>
+
+<dt>ค) เมื่อคุณส่งข้อความ</dt>
+<dd>เมื่อข้อความพร้อม แอปจะเปิด WhatsApp, WhatsApp Business, Telegram หรือแอป SMS โดยมีข้อความเขียนไว้แล้ว และคุณแตะ "ส่ง" เอง แอปที่คุณเลือกเป็นผู้ส่งข้อความ ตามนโยบายความเป็นส่วนตัวของแอปนั้น AutoRappel ไม่ส่งอะไรเอง</dd>
+
+<dt>ง) การอัปเดต</dt>
+<dd>มาทาง Google Play แอปไม่ค้นหาการอัปเดตเอง</dd>
+
+</dl>
+<p>นอกจากนั้นไม่มีอะไรออกจากโทรศัพท์ การเชื่อมต่อของแอปเข้ารหัสไว้ (HTTPS) และไม่อนุญาตการรับส่งข้อมูลที่ไม่เข้ารหัส</p>
+<h2>4. เสียงและภาษาของคุณ</h2>
+<p>แอปมี 26 ภาษา (ฝรั่งเศส อังกฤษ ฮีบรู อาหรับ สเปน โปรตุเกสแบบบราซิล เยอรมัน อิตาลี รัสเซีย ตุรกี ญี่ปุ่น ฮินดี โปแลนด์ ดัตช์ ยูเครน เปอร์เซีย อูรดู เบงกาลี ไทย เวียดนาม อินโดนีเซีย มาเลย์ ฟิลิปปินส์ เกาหลี จีนตัวย่อและตัวเต็ม) คุณเลือกภาษาในการตั้งค่า Android (ภาษาสำหรับแต่ละแอป) หรือแอปใช้ภาษาตามโทรศัพท์ ตัวเลือกนี้อยู่ในโทรศัพท์ของคุณ ผู้ช่วย AI มีให้เฉพาะ <strong>ภาษาฝรั่งเศสและอังกฤษ</strong>: โดยจะเขียนเป็นภาษาที่เลือกในแอป บนโทรศัพท์ ในอีก 24 ภาษา ผู้ช่วยจะไม่ปรากฏและไม่มีการดาวน์โหลดใด ๆ คำสั่งเสียงและการพิมพ์ด่วนเข้าใจเฉพาะ <strong>ภาษาฝรั่งเศสและอังกฤษ</strong> ในอีก 24 ภาษาจะไม่มีไมโครโฟน: คุณพิมพ์การเตือนแล้วเลือกวันที่และเวลาบนหน้าจอ เมื่อใช้เสียงได้ ไมโครโฟนจะเปิดเฉพาะเมื่อคุณแตะปุ่มไมโครโฟน (หรือไทล์การตั้งค่าด่วนหรือทางลัดของแอป) แอปขอให้ Android จดจำเสียงของคุณ <strong>บนอุปกรณ์</strong> และไม่ใช้โหมดจดจำแบบออนไลน์เด็ดขาด หากโทรศัพท์ไม่รองรับ ปุ่มไมโครโฟนจะถูกซ่อน แอปไม่บันทึกเสียงของคุณ: แอปรับเฉพาะข้อความที่จดจำได้ แล้ววิเคราะห์ในโทรศัพท์เพื่อสร้างการเตือน ส่วนประกอบการจดจำเสียงเป็นส่วนหนึ่งของโทรศัพท์ จัดหาโดยผู้ผลิตหรือ Google ส่วนนี้เป็นผู้ประมวลผลเสียง ตามนโยบายของผู้เผยแพร่</p>
+<h2>5. สิทธิ์ที่ขอ และเหตุผล</h2>
+<ul>
+<li><strong>การแจ้งเตือน</strong>: เพื่อแสดงการเตือนและข้อความที่ต้องส่ง</li>
+<li><strong>นาฬิกาปลุกและการเตือนตรงเวลา</strong>: เพื่อให้ดังตรงเวลาพอดี คุณให้สิทธิ์นี้ในการตั้งค่า Android</li>
+<li><strong>แบตเตอรี่ไม่จำกัด</strong>: เฉพาะเมื่อคุณเลือกเองในรายการของ Android ที่แอปเปิดให้ เพื่อไม่ให้โทรศัพท์พักการทำงานของแอปและการเตือน</li>
+<li><strong>การเริ่มต้นโทรศัพท์</strong>: เพื่อตั้งเวลาการเตือนใหม่หลังรีสตาร์ต</li>
+<li><strong>ไมโครโฟน</strong>: เพื่อพูดบันทึกการเตือน (เป็นภาษาฝรั่งเศสหรืออังกฤษ) เฉพาะเมื่อคุณแตะ</li>
+<li><strong>ปฏิทิน (อ่านอย่างเดียว)</strong>: เพื่อแจ้งคุณก่อนถึงนัดหมาย หากคุณต้องการ</li>
+<li><strong>อินเทอร์เน็ต</strong>: การซื้อ Premium และการดาวน์โหลดโมเดล AI (ข้อ 3)</li>
+<li><strong>การซื้อผ่าน Google Play</strong>: การซื้อ Premium</li>
+</ul>
+<p>คุณยกเลิกสิทธิ์แต่ละรายการได้ทุกเมื่อในการตั้งค่า Android</p>
+<h2>6. ไม่มีโฆษณา ไม่ติดตาม ไม่ขายข้อมูล</h2>
+<p>แอปไม่มีโฆษณา ไม่มีเครื่องมือวิเคราะห์หรือติดตาม และไม่อ่านรหัสโฆษณา เราไม่ขายหรือให้เช่าข้อมูลใด ๆ และไม่ส่งต่อให้ใคร นอกเหนือจากที่อธิบายในข้อ 3</p>
+<h2>7. เด็ก</h2>
+<p>AutoRappel ไม่ได้ออกแบบมาสำหรับเด็ก แอปไม่เก็บรวบรวมข้อมูลของใคร รวมถึงเด็ก: สิ่งที่แอปบันทึกอยู่ในโทรศัพท์ของผู้ใช้</p>
+<h2>8. การเก็บรักษาและการลบ</h2>
+<ul>
+<li><strong>เราไม่เก็บอะไรเลย</strong>: เราไม่มีข้อมูลเกี่ยวกับคุณที่ต้องลบ</li>
+<li><strong>การถอนการติดตั้งแอปจะลบทุกอย่าง</strong> ที่แอปเก็บในพื้นที่ของตัวเอง: การเตือน ข้อความ การตั้งค่า รายงานข้อขัดข้อง ค่าที่วัด โมเดล AI คุณยังล้างข้อมูลได้ที่การตั้งค่า Android → แอป → AutoRappel → พื้นที่เก็บข้อมูล</li>
+<li><strong>ข้อมูลสำรอง</strong> ที่คุณสร้างจะยังอยู่ใน <code>Downloads/AutoRappel</code> หลังถอนการติดตั้ง: ลบด้วยตัวเองผ่านโปรแกรมจัดการไฟล์หากไม่ต้องการแล้ว สำเนาที่คุณส่งไปยังแอปอื่นจะยังอยู่ในแอปนั้น</li>
+<li>ข้อมูลที่ Google (Google Play) หรือ Hugging Face จัดการเป็นไปตามนโยบายของบริษัทเหล่านั้น โปรดติดต่อบริษัทโดยตรง</li>
+</ul>
+<h2>9. สิทธิ์ของคุณ</h2>
+<p>เนื่องจากเราไม่มีข้อมูลส่วนบุคคลของคุณ คุณจึงไม่ต้องขอให้เราเปิดเผย แก้ไข หรือลบอะไร: ข้อมูลอยู่ในโทรศัพท์ของคุณและอยู่ในการควบคุมของคุณ ขึ้นอยู่กับที่ที่คุณอาศัยอยู่ (เช่น GDPR ในสหภาพยุโรป) คุณมีสิทธิ์ในข้อมูลที่ Google หรือ Hugging Face ถืออยู่: โปรดใช้สิทธิ์กับบริษัทเหล่านั้น คำถาม: <a href="mailto:skillit.ny@gmail.com">skillit.ny@gmail.com</a></p>
+<h2>10. การเปลี่ยนแปลงนโยบายนี้</h2>
+<p>หากแอปเปลี่ยนวิธีใช้ข้อมูลของคุณ (เช่น คุณสมบัติใหม่ที่ใช้อินเทอร์เน็ต) เราจะอัปเดตหน้านี้ที่ที่อยู่เดิม พร้อมวันที่ใหม่ ก่อนที่เวอร์ชันนั้นจะเผยแพร่</p>
+<h2>11. ติดต่อ</h2>
+<p>Babelo · <a href="mailto:skillit.ny@gmail.com">skillit.ny@gmail.com</a></p>
+<p class="meta">อัปเดตล่าสุด: 1 มกราคม 2027</p>
+</main>
+</body>
+</html>

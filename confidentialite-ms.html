@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="ms">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>AutoRappel: Dasar privasi</title>
+<style>
+  :root{
+    --bg:#ffffff; --fg:#1b1d21; --muted:#5a6068; --line:#dde1e6; --card:#f5f7fa; --accent:#1a5fb4;
+  }
+  @media (prefers-color-scheme: dark){
+    :root{ --bg:#14161a; --fg:#e8eaed; --muted:#a3a9b1; --line:#2c3037; --card:#1c1f25; --accent:#8ab4f8; }
+  }
+  *{box-sizing:border-box}
+  html{-webkit-text-size-adjust:100%}
+  body{margin:0;background:var(--bg);color:var(--fg);font:17px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,"Noto Sans","Noto Sans Hebrew","Noto Sans Arabic","Noto Sans JP","Noto Sans Devanagari",Helvetica,Arial,sans-serif}
+  main{max-width:44rem;margin:0 auto;padding:20px 16px 56px}
+  h1{font-size:1.7rem;line-height:1.25;margin:.2em 0 .3em}
+  h2{font-size:1.2rem;line-height:1.3;margin:1.9em 0 .5em;padding-top:.4em;border-top:1px solid var(--line)}
+  p,ul,dl{margin:.6em 0}
+  ul{padding-inline-start:1.3em;padding-inline-end:0}
+  li{margin:.3em 0}
+  dt{font-weight:650;margin-top:.8em}
+  dd{margin:.1em 0 0 0;color:var(--fg)}
+  a{color:var(--accent)}
+  .langs{font-size:.95rem;line-height:1.9;margin:0 0 1.2em;padding:8px 12px;background:var(--card);border:1px solid var(--line);border-radius:12px}
+  .langs a,.langs strong{display:inline-block;margin-inline-end:.6em;white-space:nowrap}
+  .meta{color:var(--muted);font-size:.95rem}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px 16px;margin:1em 0}
+  .card p:first-child{margin-top:0}.card p:last-child{margin-bottom:0}
+  code{font:.92em ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;word-break:break-word;direction:ltr;unicode-bidi:isolate}
+  a[href^="mailto:"]{direction:ltr;unicode-bidi:isolate;display:inline-block}
+</style>
+</head>
+<body>
+<main>
+<nav class="langs" aria-label="Bahasa">
+<a href="confidentialite.html" lang="fr" hreflang="fr">Français</a>
+<a href="confidentialite-en.html" lang="en" hreflang="en">English</a>
+<a href="confidentialite-he.html" lang="he" hreflang="he">עברית</a>
+<a href="confidentialite-ar.html" lang="ar" hreflang="ar">العربية</a>
+<a href="confidentialite-es.html" lang="es" hreflang="es">Español</a>
+<a href="confidentialite-pt-BR.html" lang="pt-BR" hreflang="pt-BR">Português (Brasil)</a>
+<a href="confidentialite-de.html" lang="de" hreflang="de">Deutsch</a>
+<a href="confidentialite-it.html" lang="it" hreflang="it">Italiano</a>
+<a href="confidentialite-ru.html" lang="ru" hreflang="ru">Русский</a>
+<a href="confidentialite-tr.html" lang="tr" hreflang="tr">Türkçe</a>
+<a href="confidentialite-ja.html" lang="ja" hreflang="ja">日本語</a>
+<a href="confidentialite-hi.html" lang="hi" hreflang="hi">हिन्दी</a>
+<a href="confidentialite-nl.html" lang="nl" hreflang="nl">Nederlands</a>
+<a href="confidentialite-pl.html" lang="pl" hreflang="pl">Polski</a>
+<a href="confidentialite-uk.html" lang="uk" hreflang="uk">Українська</a>
+<a href="confidentialite-zh-CN.html" lang="zh-CN" hreflang="zh-CN">简体中文</a>
+<a href="confidentialite-zh-TW.html" lang="zh-TW" hreflang="zh-TW">繁體中文</a>
+<a href="confidentialite-ko.html" lang="ko" hreflang="ko">한국어</a>
+<a href="confidentialite-id.html" lang="id" hreflang="id">Bahasa Indonesia</a>
+<a href="confidentialite-vi.html" lang="vi" hreflang="vi">Tiếng Việt</a>
+<a href="confidentialite-th.html" lang="th" hreflang="th">ไทย</a>
+<a href="confidentialite-fa.html" lang="fa" hreflang="fa">فارسی</a>
+<a href="confidentialite-ur.html" lang="ur" hreflang="ur">اردو</a>
+<a href="confidentialite-bn.html" lang="bn" hreflang="bn">বাংলা</a>
+<strong lang="ms">Bahasa Melayu</strong>
+<a href="confidentialite-fil.html" lang="fil" hreflang="fil">Filipino</a>
+</nav>
+<h1>AutoRappel: Dasar privasi</h1>
+<p class="meta">Kemas kini terakhir: 1 Januari 2027 (versi 1.2) · Versi Google Play bagi aplikasi AutoRappel (pakej <code>com.yoni.autorappel</code>)</p>
+<div class="card">
+<p><strong>Ringkasnya.</strong> Tiada akaun. Tiada iklan. Tiada penjejakan. Kami tidak pernah menjual data. Peringatan, mesej dan kalendar anda kekal dalam telefon anda.</p>
+<p>Hanya dua perkara menggunakan internet: <strong>pembelian Premium</strong> (melalui Google Play) dan, <strong>jika anda menghidupkannya</strong> (hanya boleh dalam bahasa Perancis atau Inggeris), <strong>satu muat turun model pembantu AI</strong> (dari Hugging Face). Butirannya di bawah.</p>
+</div>
+<h2>1. Siapa yang bertanggungjawab</h2>
+<p>Aplikasi ini diterbitkan oleh Babelo ("kami"). Untuk sebarang soalan tentang dasar ini: <a href="mailto:skillit.ny@gmail.com">skillit.ny@gmail.com</a>.</p>
+<p>Kami tidak mengendalikan pelayan yang menerima data anda dan kami tidak pernah melihatnya: aplikasi berfungsi dalam telefon anda.</p>
+<h2>2. Apa yang disimpan oleh aplikasi dalam telefon anda</h2>
+<p>Maklumat ini ditulis dalam storan peribadi aplikasi dalam telefon anda dan tidak keluar dengan sendirinya:</p>
+<ul>
+<li>peringatan, janji temu dan mesej berjadual anda (teks, masa, hari);</li>
+<li>penerima mesej, jika anda memilihnya: aplikasi <strong>tidak</strong> mempunyai akses kepada seluruh buku alamat anda, hanya kepada kenalan (nama dan nombor) yang anda ketik dalam pemilih kenalan Android;</li>
+<li>tetapan anda (termasuk bahasa aplikasi) dan status pembelian Premium anda;</li>
+<li>kalendar anda, <strong>hanya jika anda membenarkannya</strong>: aplikasi membacanya (baca sahaja, tiada apa-apa diubah) untuk memaklumkan anda sebelum janji temu. Aplikasi tidak menyalinnya ke luar telefon;</li>
+<li><strong>laporan ranap</strong> apabila aplikasi ranap (paling banyak 5): tarikh, versi aplikasi, versi Android, model telefon dan baris kod program. Laporan ini <strong>tidak</strong> mengandungi mesej, nama atau nombor. Laporan kekal dalam telefon; ia hanya keluar jika anda mengetik "Hantar laporan" dan memilih sendiri aplikasi penghantar (anda melihat teksnya dahulu);</li>
+<li><strong>ukuran pembantu AI</strong> (tempoh dan nombor sahaja, tidak pernah teks);</li>
+<li>fail model pembantu AI, jika anda memuat turunnya;</li>
+<li><strong>sandaran</strong> yang anda buat sendiri dalam Tetapan: satu fail ditulis ke <code>Downloads/AutoRappel</code> dan Android membuka helaian perkongsian. Fail ini mengandungi peringatan dan mesej anda (jadi juga nama dan nombor penerima). Fail hanya keluar jika anda memilih aplikasi dalam helaian perkongsian.</li>
+</ul>
+<p>Aplikasi juga menyemak sama ada WhatsApp, WhatsApp Business dan Telegram dipasang, untuk memaparkan butang yang betul. Maklumat ini kekal dalam telefon anda.</p>
+<p>Sandaran automatik Android (awan dan pemindahan antara telefon) dimatikan untuk aplikasi ini: Android tidak menyalin datanya ke tempat lain.</p>
+<h2>3. Apa yang keluar dari telefon</h2>
+<dl>
+<dt>a) Pembelian Premium: Google Play</dt>
+<dd>Premium ialah pembelian sekali sahaja melalui helaian pembayaran Google Play. Google memproses pembayaran; aplikasi tidak pernah melihat butiran kad atau pembayaran anda, dan hanya menerima pengesahan bahawa pembelian telah dibuat. Aplikasi menggunakan Google Play Billing Library, yang berkomunikasi dengan aplikasi Google Play dalam telefon anda. Menurut Google, pustaka ini juga merekodkan log teknikal tentang penggunaannya sendiri (panggilan berjaya atau gagal, masalah sambungan) untuk menambah baik dirinya (nota keluaran Google Play Billing Library 6); kami tidak menerima log ini. Google mengendalikan data ini di bawah dasarnya sendiri: <a href="https://policies.google.com/privacy">policies.google.com/privacy</a>.</dd>
+
+<dt>b) Pembantu AI: satu muat turun dari Hugging Face (jika anda menghidupkannya)</dt>
+<dd>Jika anda mengetik "Hidupkan pembantu AI", telefon anda memuat turun fail kira-kira 2.6 GB, melalui Wi-Fi sahaja, dari repositori awam <code>litert-community</code> di Hugging Face (huggingface.co dan rangkaian penghantarannya). Seperti mana-mana muat turun internet, Hugging Face melihat alamat IP telefon anda dan permintaan untuk fail itu. Aplikasi tidak menghantar apa-apa lagi: tiada akaun, tiada pengecam, tiada kandungan. Aplikasi kemudian menyemak cap jari fail itu. Hugging Face mengendalikan alamat IP di bawah dasarnya sendiri: <a href="https://huggingface.co/privacy">huggingface.co/privacy</a>. Setelah fail itu ada, pembantu berjalan <strong>dalam telefon anda, tanpa internet</strong>: mesej anda tidak pernah dihantar. Anda boleh membuangnya pada bila-bila masa ("Alih keluar pembantu AI"). Jika anda tidak menghidupkannya, tiada apa-apa dimuat turun.</dd>
+
+<dt>c) Apabila anda menghantar mesej</dt>
+<dd>Apabila mesej sudah siap, aplikasi membuka WhatsApp, WhatsApp Business, Telegram atau aplikasi SMS dengan teks yang sudah ditulis, dan anda sendiri mengetik "hantar". Aplikasi yang anda pilih menghantar mesej itu, di bawah dasar privasinya sendiri. AutoRappel sendiri tidak menghantar apa-apa.</dd>
+
+<dt>d) Kemas kini</dt>
+<dd>Kemas kini datang melalui Google Play. Aplikasi tidak mencari kemas kini sendiri.</dd>
+
+</dl>
+<p>Tiada apa-apa lagi yang keluar dari telefon. Sambungan aplikasi disulitkan (HTTPS); trafik tanpa penyulitan tidak dibenarkan.</p>
+<h2>4. Suara dan bahasa anda</h2>
+<p>Aplikasi ini tersedia dalam 26 bahasa (Perancis, Inggeris, Ibrani, Arab, Sepanyol, Portugis Brazil, Jerman, Itali, Rusia, Turki, Jepun, Hindi, Poland, Belanda, Ukraine, Parsi, Urdu, Bengali, Thai, Vietnam, Indonesia, Melayu, Filipina, Korea, Cina Ringkas dan Tradisional). Anda memilih bahasa dalam tetapan Android (bahasa setiap aplikasi) atau aplikasi mengikut telefon anda; pilihan ini kekal dalam telefon anda. Pembantu AI hanya ditawarkan dalam bahasa <strong>Perancis dan Inggeris</strong>: pembantu kemudian menulis dalam bahasa yang dipilih dalam aplikasi, pada telefon. Dalam 24 bahasa yang lain, pembantu tidak dipaparkan dan tiada apa-apa dimuat turun. Arahan suara dan input pantas hanya memahami bahasa <strong>Perancis dan Inggeris</strong>; dalam 24 bahasa yang lain, tiada mikrofon: anda menaip peringatan, kemudian memilih tarikh dan masa pada skrin. Apabila suara tersedia, mikrofon hanya dibuka apabila anda mengetik butang mikrofon (atau jubin tetapan pantas atau pintasan aplikasi). Aplikasi meminta Android mengecam suara anda <strong>pada peranti</strong> dan tidak pernah menggunakan mod pengecaman dalam talian; jika telefon anda tidak menyokongnya, butang mikrofon disembunyikan. Aplikasi tidak merakam suara anda: aplikasi hanya menerima teks yang dicam dan menganalisisnya dalam telefon untuk membuat peringatan. Komponen pengecaman suara ialah sebahagian daripada telefon anda, dibekalkan oleh pengeluarnya atau oleh Google; komponen itulah yang memproses bunyi, mengikut dasar penerbitnya.</p>
+<h2>5. Kebenaran yang diminta, dan sebabnya</h2>
+<ul>
+<li><strong>Pemberitahuan</strong>: untuk memaparkan peringatan dan mesej yang perlu dihantar.</li>
+<li><strong>Penggera dan peringatan tepat</strong>: untuk berbunyi tepat pada masanya. Anda memberikannya dalam tetapan Android.</li>
+<li><strong>Bateri tanpa sekatan</strong>: hanya jika anda memilihnya sendiri dalam senarai Android yang dibuka oleh aplikasi, supaya telefon tidak menidurkan aplikasi dan peringatannya.</li>
+<li><strong>Permulaan telefon</strong>: untuk menjadualkan semula peringatan selepas telefon dimulakan semula.</li>
+<li><strong>Mikrofon</strong>: untuk menyebut peringatan (dalam bahasa Perancis atau Inggeris), hanya apabila anda mengetik.</li>
+<li><strong>Kalendar (baca sahaja)</strong>: untuk memaklumkan anda sebelum janji temu, jika anda mahu.</li>
+<li><strong>Internet</strong>: pembelian Premium dan muat turun model AI (bahagian 3).</li>
+<li><strong>Pembelian Google Play</strong>: pembelian Premium.</li>
+</ul>
+<p>Anda boleh menarik balik setiap kebenaran pada bila-bila masa dalam tetapan Android.</p>
+<h2>6. Tiada iklan, tiada penjejakan, tiada jualan</h2>
+<p>Aplikasi ini tidak mengandungi iklan, alat analitis atau alat penjejakan, dan tidak membaca ID pengiklanan. Kami tidak menjual atau menyewakan sebarang data, dan tidak memberikannya kepada sesiapa, selain daripada yang diterangkan dalam bahagian 3.</p>
+<h2>7. Kanak-kanak</h2>
+<p>AutoRappel tidak direka untuk kanak-kanak. Aplikasi ini tidak mengumpulkan data tentang sesiapa, termasuk kanak-kanak: apa yang direkodkannya kekal dalam telefon orang yang menggunakannya.</p>
+<h2>8. Penyimpanan dan pemadaman</h2>
+<ul>
+<li><strong>Kami tidak menyimpan apa-apa</strong>: kami tidak mempunyai data tentang anda yang perlu dipadamkan.</li>
+<li><strong>Menyahpasang aplikasi memadamkan semuanya</strong> dalam storannya sendiri: peringatan, mesej, tetapan, laporan ranap, ukuran, model AI. Anda juga boleh mengosongkan datanya dalam Tetapan Android → Aplikasi → AutoRappel → Storan.</li>
+<li><strong>Sandaran</strong> yang anda buat kekal dalam <code>Downloads/AutoRappel</code> selepas aplikasi dinyahpasang: padamkan sendiri dengan pengurus fail jika anda tidak memerlukannya lagi. Salinan yang anda hantar ke aplikasi lain kekal dalam aplikasi itu.</li>
+<li>Data yang dikendalikan oleh Google (Google Play) atau Hugging Face tertakluk pada dasar mereka; hubungi mereka.</li>
+</ul>
+<h2>9. Hak anda</h2>
+<p>Oleh sebab kami tidak menyimpan data peribadi anda, anda tidak perlu meminta kami menunjukkan, membetulkan atau memadamkan apa-apa: data anda berada dalam telefon anda, di bawah kawalan anda. Bergantung pada tempat anda tinggal (contohnya GDPR di Kesatuan Eropah), anda mempunyai hak ke atas data yang disimpan oleh Google atau Hugging Face: gunakan hak itu dengan mereka. Soalan: <a href="mailto:skillit.ny@gmail.com">skillit.ny@gmail.com</a>.</p>
+<h2>10. Perubahan pada dasar ini</h2>
+<p>Jika aplikasi mengubah apa yang dilakukannya dengan data anda (contohnya ciri baharu yang menggunakan internet), kami akan mengemas kini halaman ini, di alamat yang sama, dengan tarikh baharu, sebelum versi berkenaan dikeluarkan.</p>
+<h2>11. Hubungi kami</h2>
+<p>Babelo · <a href="mailto:skillit.ny@gmail.com">skillit.ny@gmail.com</a></p>
+<p class="meta">Kemas kini terakhir: 1 Januari 2027.</p>
+</main>
+</body>
+</html>

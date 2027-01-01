@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="fil">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>AutoRappel: Patakaran sa privacy</title>
+<style>
+  :root{
+    --bg:#ffffff; --fg:#1b1d21; --muted:#5a6068; --line:#dde1e6; --card:#f5f7fa; --accent:#1a5fb4;
+  }
+  @media (prefers-color-scheme: dark){
+    :root{ --bg:#14161a; --fg:#e8eaed; --muted:#a3a9b1; --line:#2c3037; --card:#1c1f25; --accent:#8ab4f8; }
+  }
+  *{box-sizing:border-box}
+  html{-webkit-text-size-adjust:100%}
+  body{margin:0;background:var(--bg);color:var(--fg);font:17px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,"Noto Sans","Noto Sans Hebrew","Noto Sans Arabic","Noto Sans JP","Noto Sans Devanagari",Helvetica,Arial,sans-serif}
+  main{max-width:44rem;margin:0 auto;padding:20px 16px 56px}
+  h1{font-size:1.7rem;line-height:1.25;margin:.2em 0 .3em}
+  h2{font-size:1.2rem;line-height:1.3;margin:1.9em 0 .5em;padding-top:.4em;border-top:1px solid var(--line)}
+  p,ul,dl{margin:.6em 0}
+  ul{padding-inline-start:1.3em;padding-inline-end:0}
+  li{margin:.3em 0}
+  dt{font-weight:650;margin-top:.8em}
+  dd{margin:.1em 0 0 0;color:var(--fg)}
+  a{color:var(--accent)}
+  .langs{font-size:.95rem;line-height:1.9;margin:0 0 1.2em;padding:8px 12px;background:var(--card);border:1px solid var(--line);border-radius:12px}
+  .langs a,.langs strong{display:inline-block;margin-inline-end:.6em;white-space:nowrap}
+  .meta{color:var(--muted);font-size:.95rem}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px 16px;margin:1em 0}
+  .card p:first-child{margin-top:0}.card p:last-child{margin-bottom:0}
+  code{font:.92em ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;word-break:break-word;direction:ltr;unicode-bidi:isolate}
+  a[href^="mailto:"]{direction:ltr;unicode-bidi:isolate;display:inline-block}
+</style>
+</head>
+<body>
+<main>
+<nav class="langs" aria-label="Mga wika">
+<a href="confidentialite.html" lang="fr" hreflang="fr">Français</a>
+<a href="confidentialite-en.html" lang="en" hreflang="en">English</a>
+<a href="confidentialite-he.html" lang="he" hreflang="he">עברית</a>
+<a href="confidentialite-ar.html" lang="ar" hreflang="ar">العربية</a>
+<a href="confidentialite-es.html" lang="es" hreflang="es">Español</a>
+<a href="confidentialite-pt-BR.html" lang="pt-BR" hreflang="pt-BR">Português (Brasil)</a>
+<a href="confidentialite-de.html" lang="de" hreflang="de">Deutsch</a>
+<a href="confidentialite-it.html" lang="it" hreflang="it">Italiano</a>
+<a href="confidentialite-ru.html" lang="ru" hreflang="ru">Русский</a>
+<a href="confidentialite-tr.html" lang="tr" hreflang="tr">Türkçe</a>
+<a href="confidentialite-ja.html" lang="ja" hreflang="ja">日本語</a>
+<a href="confidentialite-hi.html" lang="hi" hreflang="hi">हिन्दी</a>
+<a href="confidentialite-nl.html" lang="nl" hreflang="nl">Nederlands</a>
+<a href="confidentialite-pl.html" lang="pl" hreflang="pl">Polski</a>
+<a href="confidentialite-uk.html" lang="uk" hreflang="uk">Українська</a>
+<a href="confidentialite-zh-CN.html" lang="zh-CN" hreflang="zh-CN">简体中文</a>
+<a href="confidentialite-zh-TW.html" lang="zh-TW" hreflang="zh-TW">繁體中文</a>
+<a href="confidentialite-ko.html" lang="ko" hreflang="ko">한국어</a>
+<a href="confidentialite-id.html" lang="id" hreflang="id">Bahasa Indonesia</a>
+<a href="confidentialite-vi.html" lang="vi" hreflang="vi">Tiếng Việt</a>
+<a href="confidentialite-th.html" lang="th" hreflang="th">ไทย</a>
+<a href="confidentialite-fa.html" lang="fa" hreflang="fa">فارسی</a>
+<a href="confidentialite-ur.html" lang="ur" hreflang="ur">اردو</a>
+<a href="confidentialite-bn.html" lang="bn" hreflang="bn">বাংলা</a>
+<a href="confidentialite-ms.html" lang="ms" hreflang="ms">Bahasa Melayu</a>
+<strong lang="fil">Filipino</strong>
+</nav>
+<h1>AutoRappel: Patakaran sa privacy</h1>
+<p class="meta">Huling na-update: Enero 1, 2027 (bersyon 1.2) · Bersyon ng AutoRappel app sa Google Play (package <code>com.yoni.autorappel</code>)</p>
+<div class="card">
+<p><strong>Sa madaling sabi.</strong> Walang account. Walang ad. Walang pag-track. Hindi kami kailanman nagbebenta ng data. Nananatili sa phone mo ang mga paalala, mensahe at calendar mo.</p>
+<p>Dalawang bagay lang ang gumagamit ng internet: ang <strong>pagbili ng Premium</strong> (sa pamamagitan ng Google Play) at, <strong>kung io-on mo</strong> (posible lang sa French o English), ang <strong>isang beses na pag-download ng model ng AI assistant</strong> (mula sa Hugging Face). Nasa ibaba ang mga detalye.</p>
+</div>
+<h2>1. Sino ang responsable</h2>
+<p>Inilalathala ang app ng Babelo ("kami"). Para sa anumang tanong tungkol sa patakarang ito: <a href="mailto:skillit.ny@gmail.com">skillit.ny@gmail.com</a>.</p>
+<p>Wala kaming server na tumatanggap ng data mo at hindi namin ito kailanman nakikita: sa phone mo gumagana ang app.</p>
+<h2>2. Ang itinatago ng app sa phone mo</h2>
+<p>Isinusulat ang impormasyong ito sa pribadong storage ng app sa phone mo at hindi ito kusang lumalabas doon:</p>
+<ul>
+<li>ang mga paalala, appointment at naka-schedule mong mensahe (text, oras, araw);</li>
+<li>ang tatanggap ng mensahe, kapag pumili ka: <strong>walang</strong> access ang app sa buong address book mo, kundi sa contact lang (pangalan at numero) na tina-tap mo sa contact picker ng Android;</li>
+<li>ang mga setting mo (kasama ang wika ng app) at ang status ng pagbili mo ng Premium;</li>
+<li>ang calendar mo, <strong>kung papayagan mo lang</strong>: binabasa ito ng app (basa lang, walang binabago) para abisuhan ka bago ang appointment. Hindi nito kinokopya ang calendar palabas ng phone;</li>
+<li>isang <strong>ulat ng pag-crash</strong> kapag nag-crash ang app (hanggang 5): petsa, bersyon ng app, bersyon ng Android, modelo ng phone at mga linya ng code ng programa. <strong>Wala</strong> itong mensahe, pangalan o numero. Nananatili ito sa phone; lalabas lang ito kung ita-tap mo ang "Ipadala ang ulat" at ikaw mismo ang pipili ng app na gagamitin (makikita mo muna ang text);</li>
+<li><strong>mga sukat ng AI assistant</strong> (tagal at bilang lang, hindi kailanman text);</li>
+<li>ang file ng model ng AI assistant, kung na-download mo ito;</li>
+<li>ang mga <strong>backup</strong> na ikaw mismo ang gumagawa sa Settings: may file na isinusulat sa <code>Downloads/AutoRappel</code> at binubuksan ng Android ang share sheet. Nasa file na ito ang mga paalala at mensahe mo (kaya kasama ang pangalan at numero ng mga tatanggap). Lalabas lang ito kung pipili ka ng app sa share sheet.</li>
+</ul>
+<p>Tinitingnan din ng app kung naka-install ang WhatsApp, WhatsApp Business at Telegram, para maipakita ang mga tamang button. Nananatili ito sa phone mo.</p>
+<p>Naka-off para sa app na ito ang awtomatikong backup ng Android (cloud at paglipat sa ibang phone): hindi kinokopya ng Android ang data nito saanman.</p>
+<h2>3. Ang lumalabas sa phone</h2>
+<dl>
+<dt>a) Pagbili ng Premium: Google Play</dt>
+<dd>Isang beses na pagbili ang Premium sa payment sheet ng Google Play. Ang Google ang nagpoproseso ng bayad; hindi kailanman nakikita ng app ang detalye ng card o bayad mo, at ang kumpirmasyon lang ng pagbili ang natatanggap nito. Gumagamit ang app ng Google Play Billing Library, na nakikipag-ugnayan sa Google Play app sa phone mo. Ayon sa Google, nagtatala rin ang library na ito ng mga teknikal na log tungkol sa sarili nitong paggamit (tagumpay o pagpalya ng mga call, problema sa koneksyon) para mapahusay ito (release notes ng Google Play Billing Library 6); hindi namin natatanggap ang mga log na ito. Pinoproseso ng Google ang data na ito ayon sa sarili nitong patakaran: <a href="https://policies.google.com/privacy">policies.google.com/privacy</a>.</dd>
+
+<dt>b) Ang AI assistant: isang beses na pag-download mula sa Hugging Face (kung io-on mo)</dt>
+<dd>Kapag tinap mo ang "I-on ang AI assistant", magda-download ang phone mo ng file na mga 2.6 GB, sa Wi-Fi lang, mula sa pampublikong repository na <code>litert-community</code> ng Hugging Face (huggingface.co at ang delivery network nito). Tulad ng anumang pag-download sa internet, nakikita ng Hugging Face ang IP address ng phone mo at ang kahilingan para sa file. Wala nang ibang ipinapadala ang app: walang account, walang identifier, walang nilalaman. Pagkatapos, sinusuri ng app ang fingerprint ng file. Pinoproseso ng Hugging Face ang IP address ayon sa sarili nitong patakaran: <a href="https://huggingface.co/privacy">huggingface.co/privacy</a>. Kapag nandoon na ang file, gumagana ang assistant <strong>sa phone mo, nang walang internet</strong>: hindi kailanman ipinapadala ang mga mensahe mo. Maaalis mo ito anumang oras ("Alisin ang AI assistant"). Kung hindi mo ito io-on, walang mada-download.</dd>
+
+<dt>c) Kapag nagpadala ka ng mensahe</dt>
+<dd>Kapag handa na ang mensahe, binubuksan ng app ang WhatsApp, WhatsApp Business, Telegram o SMS app mo nang may nakasulat nang text, at ikaw mismo ang magta-tap ng "ipadala". Ang app na pinili mo ang nagpapadala ng mensahe, ayon sa sarili nitong patakaran sa privacy. Walang ipinapadala ang AutoRappel mismo.</dd>
+
+<dt>d) Mga update</dt>
+<dd>Dumarating ang mga ito sa Google Play. Hindi kusang naghahanap ng update ang app.</dd>
+
+</dl>
+<p>Wala nang ibang lumalabas sa phone. Naka-encrypt ang mga koneksyon ng app (HTTPS); hindi pinapayagan ang hindi naka-encrypt na trapiko.</p>
+<h2>4. Ang boses at wika mo</h2>
+<p>Available ang app sa 26 na wika (French, English, Hebrew, Arabic, Spanish, Brazilian Portuguese, German, Italian, Russian, Turkish, Japanese, Hindi, Polish, Dutch, Ukrainian, Persian, Urdu, Bengali, Thai, Vietnamese, Indonesian, Malay, Filipino, Korean, Simplified at Traditional Chinese). Pinipili mo ang wika sa settings ng Android (wika kada app) o sinusundan ng app ang phone mo; nananatili sa phone mo ang pagpiling ito. Sa <strong>French at English</strong> lang iniaalok ang AI assistant: sumusulat ito sa wikang pinili sa app, sa phone mismo. Sa iba pang 24 na wika, hindi ito lumalabas at walang dina-download. <strong>French at English</strong> lang ang naiintindihan ng voice command at mabilis na pag-type; sa iba pang 24 na wika, walang mikropono: ita-type mo ang paalala at pipiliin ang petsa at oras sa screen. Kapag available ang boses, bumubukas lang ang mikropono kapag tinap mo ang button ng mikropono (o ang tile sa quick settings o shortcut ng app). Hinihiling ng app sa Android na kilalanin ang boses mo <strong>sa device mismo</strong> at hindi nito kailanman ginagamit ang online na pagkilala; kung hindi ito kaya ng phone mo, nakatago ang button ng mikropono. Hindi nire-record ng app ang boses mo: ang nakilalang text lang ang natatanggap nito, na sinusuri nito sa phone para magawa ang paalala. Bahagi ng phone mo ang component sa pagkilala ng boses, mula sa manufacturer nito o sa Google; iyon ang nagpoproseso ng tunog, ayon sa patakaran ng naglathala nito.</p>
+<h2>5. Mga hinihinging pahintulot, at kung bakit</h2>
+<ul>
+<li><strong>Mga notification</strong>: para ipakita ang mga paalala at ang mga mensaheng ipapadala.</li>
+<li><strong>Mga alarm at eksaktong paalala</strong>: para tumunog sa eksaktong oras. Ibinibigay mo ito sa settings ng Android.</li>
+<li><strong>Walang limitasyong baterya</strong>: kung ikaw mismo lang ang pipili nito sa listahan ng Android na binubuksan ng app, para hindi patulugin ng phone ang app at ang mga paalala nito.</li>
+<li><strong>Pagbukas ng phone</strong>: para maiiskedyul ulit ang mga paalala pagkatapos mag-restart.</li>
+<li><strong>Mikropono</strong>: para idikta ang paalala (sa French o English), kapag nag-tap ka lang.</li>
+<li><strong>Calendar (basa lang)</strong>: para abisuhan ka bago ang mga appointment, kung gusto mo.</li>
+<li><strong>Internet</strong>: ang pagbili ng Premium at ang pag-download ng AI model (seksyon 3).</li>
+<li><strong>Mga pagbili sa Google Play</strong>: ang pagbili ng Premium.</li>
+</ul>
+<p>Mababawi mo ang bawat pahintulot anumang oras sa settings ng Android.</p>
+<h2>6. Walang ad, walang pag-track, walang pagbebenta</h2>
+<p>Walang advertising, tool sa analytics o tool sa pag-track ang app, at hindi nito binabasa ang advertising ID. Hindi kami nagbebenta o nagpaparenta ng anumang data, at hindi namin ito ibinibigay kaninuman, maliban sa inilalarawan sa seksyon 3.</p>
+<h2>7. Mga bata</h2>
+<p>Hindi idinisenyo ang AutoRappel para sa mga bata. Hindi ito nangongolekta ng data tungkol kaninuman, kasama ang mga bata: nananatili sa phone ng gumagamit ang itinatala nito.</p>
+<h2>8. Pagtatago at pagbura</h2>
+<ul>
+<li><strong>Wala kaming itinatago</strong>: wala kaming data tungkol sa iyo na kailangang burahin.</li>
+<li><strong>Binubura ng pag-uninstall ng app ang lahat</strong> ng nasa sarili nitong storage: mga paalala, mensahe, setting, ulat ng pag-crash, sukat, AI model. Puwede mo ring i-clear ang data nito sa Settings ng Android → Apps → AutoRappel → Storage.</li>
+<li>Nananatili sa <code>Downloads/AutoRappel</code> ang mga <strong>backup</strong> na ginawa mo kahit na-uninstall na ang app: burahin mo ang mga ito gamit ang file manager kung ayaw mo na. Nananatili sa ibang app ang mga kopyang ipinadala mo roon.</li>
+<li>Saklaw ng mga patakaran ng Google (Google Play) o Hugging Face ang data na pinoproseso nila; makipag-ugnayan sa kanila.</li>
+</ul>
+<h2>9. Mga karapatan mo</h2>
+<p>Dahil wala kaming personal na data mo, wala kang kailangang hilinging ipakita, itama o burahin namin: nasa phone mo ang data mo, sa kontrol mo. Depende sa kung saan ka nakatira (halimbawa, ang GDPR sa European Union), may mga karapatan ka sa data na hawak ng Google o Hugging Face: gamitin ang mga iyon sa kanila. Mga tanong: <a href="mailto:skillit.ny@gmail.com">skillit.ny@gmail.com</a>.</p>
+<h2>10. Mga pagbabago sa patakarang ito</h2>
+<p>Kung babaguhin ng app ang ginagawa nito sa data mo (halimbawa, bagong feature na gumagamit ng internet), ia-update namin ang page na ito, sa parehong address, nang may bagong petsa, bago ilabas ang kaugnay na bersyon.</p>
+<h2>11. Makipag-ugnayan</h2>
+<p>Babelo · <a href="mailto:skillit.ny@gmail.com">skillit.ny@gmail.com</a></p>
+<p class="meta">Huling na-update: Enero 1, 2027.</p>
+</main>
+</body>
+</html>
